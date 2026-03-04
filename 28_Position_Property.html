@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Position</title>
+  <style>
+    *
+    {
+        margin: 0;
+        padding: 0;
+    }
+    .box
+    {
+        height: 100px;
+        width: 100px;
+        background-color: seagreen;
+        margin: 5px;
+    }
+    #div1
+    {
+        position: static;
+    }
+    #div2
+    {
+        position: relative;
+        top: 10px;
+        left: 500px;
+    }
+    #div3
+    {
+        position: absolute;
+        top: 220px;
+
+    }
+    #div4
+    {
+        position: fixed;
+        right: 20px;
+    }
+  </style>
+</head>
+<body>
+    <div id="div1" class="box">Staic</div>
+    <div id="div2" class="box">Relative</div>
+    <div id="div3" class="box">Absolute</div>
+    <div id="div4" class="box">Fixed</div>
+   
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+</body>
+</html>

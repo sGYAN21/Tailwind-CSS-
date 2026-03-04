@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padding Property</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .pad
+        {
+            height: 50px;
+            width: 50px;
+            padding:2px;
+            margin: 5px ;
+        }
+        #first
+        {
+            border: 5px solid ;
+            background-color: slateblue;
+            font-size: 25px;
+            font-weight: 600;
+            border-radius: 5px 5px 5px 1px;
+            box-sizing: content-box;
+        }
+        #second
+        {
+            font-size: 15px;
+            font-weight: 600;
+            border: 5px dashed red;
+            background-color: greenyellow;
+            text-align: center;
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div id="first" class="pad">first</div>
+    <div id="second" class="pad">second</div>
+</body>
+</html>

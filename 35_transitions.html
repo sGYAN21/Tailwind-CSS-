@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.box{
+    height: 20px;
+    width: 100px;
+    background-color: forestgreen;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.box:hover
+{
+    height: 50px;
+    width: 150px;
+    background-color: lightcoral;
+    transition-property: all;
+    transition-duration: 2s;
+    /* transition-timing-function: ease-in-out; */
+    transition-timing-function: steps(5);
+    transition-delay: 0s;
+    /* transition: all 1s easy-in-out 0s */
+}
+.box:active
+{
+    height: 50px;
+    width: 150px;
+    background-color: red;
+}
+    </style>
+</head>
+<body>
+    <button class ="box">Pseudo</button>
+</body>
+</html>

@@ -1,0 +1,325 @@
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: "Dongle-light";
+  src: url("Dongle/Dongle-Light.ttf");
+}
+
+@font-face {
+  font-family: "Dongle-regular";
+  src: url("Dongle/Dongle-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Dongle-bold";
+  src: url("Dongle/Dongle-Bold.ttf");
+}
+
+header header {
+  display: flex;
+  padding: 8px ;
+  margin: 8px;
+  background-color: #fff;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.4);
+  
+}
+.travel-text{
+  text-decoration: none;
+  font-family: "Dongle-bold";
+  font-size: 4rem;
+  letter-spacing: .3px;
+  color: #333;
+  letter-spacing: .3px;
+  transition: all ease 0.3s;
+  padding: 0 800px 0 0;
+}
+.travel-text:hover{
+  color: #ff7f50;
+}
+
+.logo-img img {
+  width: 150px;
+  border-radius: 25px;
+  margin: 5px;
+  transition: all ease 0.3s;
+}
+.logo-img img:hover {
+  border-radius: 100px;
+
+}
+
+.nav-menu {
+  margin: 5px;
+  right: 30px;
+  display: flex;
+}
+
+.nav-menu a {
+  margin: 2px 2px 2px;
+  padding: 25px ;
+  text-decoration: none;
+  font-family: "Dongle-bold";
+  font-size: 1.6rem;
+  color: #333;
+  letter-spacing: .3px;
+  justify-content: space-evenly;
+  transition: all ease 0.3s;
+}
+.nav-menu a:hover{
+  color: #ff7f50;
+}
+.hero
+{
+  position: relative;
+  width: 100%; 
+  overflow: hidden;
+}
+.hero-image img{
+  
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.hero-content{ 
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  text-align: center;
+  color: #fff;
+}
+.hero-content h1{
+  font-family: "Dongle-bold";
+  font-size: 4rem;
+}
+.hero-content p{
+  font-family: "Dongle-regular";
+  font-size: 1.8rem;
+  margin-top: -20px;
+  margin-bottom: 10px;
+}
+.hero-button{
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.6rem;
+  background-color: #ff7f50;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-family: "Dongle-light";
+  transition: all ease 0.3s;
+}
+.hero-button:hover{
+  background-color: #333;
+}
+.destination{
+  font-size: 2.4rem;
+  font-family: "Dongle-bold";
+  margin: 40px 80px;
+  text-align: center;
+}
+.destination h2{
+margin-bottom: 40px;
+}
+.destionation-gred{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-gap: 40px;
+
+}
+.destination-item img{
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  
+}
+.destination-item {
+  text-align: left;
+}
+.destination-item h3{
+  font-size: 2rem;
+}
+.destination-item p{
+  font-family: "Dongle-regular";
+  font-size: 1.8rem;
+}
+.about{
+  text-align: center;
+  padding: 80px;
+
+}
+.about h3{
+  font-family: "Dongle-bold";
+  font-size: 3rem;
+}
+.about p{
+  font-family: "Dongle-regular";
+  font-size: 1.8rem;
+  line-height: 1;
+}
+.contact{
+  padding: 50px;
+  text-align: center;
+  background-color: #f7f7f7;
+}
+.contact h3{
+  font-family: "Dongle-bold";
+  font-size: 3rem;
+}
+.contact p{
+  font-family: "Dongle-regular";
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+.contact-info ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.contact-info li{
+  margin: 0 20px;
+  font-family: "Dongle-regular";
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  
+}
+.contact-info li a{
+  text-decoration: none;
+  font-family: "Dongle-regular";
+  color: black;
+}
+.contact-info i{
+  font-size: 24px;
+  margin-right: 10px;
+}
+.form{
+  width: 100%;
+}
+input,textarea{
+  width: 70%;
+  padding: 15px  ;
+  margin: 20px 0;
+  border: none ;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  font-size: 1rem;
+}
+textarea{
+height: 200px;
+}
+.form button{
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.6rem;
+  background-color: #ff7f50;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-family: "Dongle-light";
+  transition: all ease 0.3s;
+  border: none;
+}
+.form button:hover{
+  background-color: #333;
+}
+footer{
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+footer a{
+  color: #fff;
+  font-size: 24px;
+  margin-right: 15px;
+  
+}
+footer p{
+  font-family: "Dongle-regular";
+  font-size: 1.8rem;
+}
+@media (max-width: 1177px) {
+  .hero-content h1{
+      line-height: 0.7;
+  }
+  .hero-content p{
+      margin-top: 0;
+      line-height: 0.8;
+  }
+  .destinations img{
+      height: 250px;
+  }
+  input, textarea{
+      width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .hero-content h1{
+      margin-bottom: 5px;
+  }
+  .team-member img{
+      width: 200px;
+      height: 200px;
+  }
+  .destination-grid{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-gap: 40px;
+  }
+}
+@media (max-width:603px){
+  .hero-content h1{
+      font-size: 2rem;
+  }
+  .hero-content p{
+      font-size: 1.5rem;
+  }
+}
+@media (max-width:430px){
+  header{
+      display: none;
+  }
+  .hero-content h1{
+      font-size: 1.3rem;
+  }
+  .hero-content p{
+      font-size: 1rem;
+  }
+  .hero-button{
+      padding: 6px 22px;
+      font-size: 16px;
+  }
+  .destinations{
+      font-size: 1.5rem;
+  }
+  .destination-grid{
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      grid-gap: 40px;
+  }
+  .about{
+      padding: 0 30px;
+  }
+  .team-member img{
+      width: 250px;
+      height: 250px;
+  }
+}
+
